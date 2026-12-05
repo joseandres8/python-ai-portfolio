@@ -1,8 +1,23 @@
 {
   "name": "portfolio-mods",
-  "owner": { "name": "joseandres8" },
+  "owner": {
+    "name": "joseandres8"
+  },
   "plugins": [
-    { "name": "prompt-enhancer", "source": "./plugins/prompt-enhancer", "description": "/mejorar convierte una idea suelta en un prompt estructurado" },
-    { "name": "medidor", "source": "./plugins/medidor", "description": "Context bar y usage meter en la línea de estado" }
+    {
+      "name": "prompt-enhancer",
+      "source": "./plugins/prompt-enhancer",
+      "description": "/mejorar convierte una idea suelta en un prompt estructurado"
+    },
+    {
+      "name": "medidor",
+      "source": "./plugins/medidor",
+      "description": "Context bar y usage meter en la línea de estado"
+    },
+    {
+      "name": "modo-aprendiz",
+      "source": "./plugins/modo-aprendiz",
+      "description": "Cada vez que Claude aplica algo nuevo, lo explica en una frase"
+    }
   ]
 }
