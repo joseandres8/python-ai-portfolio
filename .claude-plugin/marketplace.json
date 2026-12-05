@@ -1,0 +1,8 @@
+{
+  "name": "portfolio-mods",
+  "owner": { "name": "joseandres8" },
+  "plugins": [
+    { "name": "prompt-enhancer", "source": "./plugins/prompt-enhancer", "description": "/mejorar convierte una idea suelta en un prompt estructurado" },
+    { "name": "medidor", "source": "./plugins/medidor", "description": "Context bar y usage meter en la línea de estado" }
+  ]
+}
